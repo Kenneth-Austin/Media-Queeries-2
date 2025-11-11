@@ -1,0 +1,55 @@
+h1 {color: gray; font-size: 50px; margin: 0;}
+  
+body {height: 100vh; display: block; background: white;}
+
+@media (max-width: 1000px) {
+    body {
+        background: teal;
+}
+    }
+
+@media (max-width: 700px) {
+    body {
+        background: plum;
+}
+    }
+
+@media (max-width: 500px) {
+    body {
+        background: lightgray;
+}
+    }
+
+@media (max-width: 900px) and (max-height: 500px) {
+    h1 {
+        letter-spacing: 4px; font-size: 36px;
+}
+    }
+
+@media (max-width: 500px) or (max-height: 700px) {
+    #one {
+        text-decoration: underline;}
+        #three {
+            text-transform: uppercase;}
+}
+
+@media (orientation: landscape){
+    h1 {
+        display: flex; justify-content: center; flex-direction: row;}
+}
+
+@media (orientation: portrait) and (max-width: 400px){
+    h1 {
+        font-size: 32px; line-height: 1.2rem;}
+}
+
+@media (min-aspect-ratio: 16/9){
+    #two {border-bottom: 6px gray solid;
+        }
+}
+
+@media print {h1 {text-transform: uppercase; color: black; text-align: center;}}
+
+@media (prefers-color-scheme: dark) {h1 {background: dark; color: rgb(230, 230, 230);}}
+
+@media (width >= 815px) and (height <= 465px) {body {font-style: italic;}}
